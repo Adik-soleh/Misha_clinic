@@ -2,7 +2,6 @@
 
 Modern marketing site + booking flow for **Ermedika Clinic**, a dermatology & aesthetics clinic in Tangerang. Built with Next.js 16 App Router, TypeScript, Tailwind CSS 4, and Framer Motion.
 
-Reference site: https://ermedikaclinic.co.id/
 
 ---
 
