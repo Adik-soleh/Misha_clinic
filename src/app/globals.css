@@ -1,26 +1,90 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-cream-50: #fdfaf6;
+  --color-cream-100: #faf5ee;
+  --color-cream-200: #f4e9d8;
+  --color-cream-300: #ebd6be;
+
+  --color-rose-50: #fdf4f0;
+  --color-rose-100: #f8e5dd;
+  --color-rose-200: #efc8b6;
+  --color-rose-300: #dfa590;
+  --color-rose-400: #c9886d;
+  --color-rose-500: #b5705a;
+  --color-rose-600: #9a5a47;
+  --color-rose-700: #7d4637;
+
+  --color-gold-100: #f5e6cc;
+  --color-gold-200: #e8cc99;
+  --color-gold-400: #c9a55a;
+  --color-gold-600: #9a7a35;
+
+  --color-charcoal-800: #2c1f1a;
+  --color-charcoal-700: #3d2c26;
+  --color-charcoal-600: #5a3f37;
+  --color-muted-500: #8a7570;
+  --color-muted-400: #a8958f;
+
+  --font-sans: "Outfit", "Inter", system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  --background: #fdfaf6;
+  --foreground: #2c1f1a;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.glass {
+  background: rgba(253, 250, 246, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(235, 214, 190, 0.4);
+}
+
+.glass-dark {
+  background: rgba(44, 31, 26, 0.7);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(201, 136, 109, 0.2);
+}
+
+@keyframes pulse-gentle {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(201, 136, 109, 0.4); }
+  50% { transform: scale(1.05); box-shadow: 0 0 0 12px rgba(201, 136, 109, 0); }
+}
+
+.pulse-wa {
+  animation: pulse-gentle 2.5s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.float-anim {
+  animation: float 4s ease-in-out infinite;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #faf5ee;
+}
+::-webkit-scrollbar-thumb {
+  background: #dfa590;
+  border-radius: 3px;
 }
