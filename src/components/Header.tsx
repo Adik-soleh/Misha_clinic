@@ -40,10 +40,10 @@ export function Header() {
             transition={{ duration: 0.6 }}
             className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-rose-300 to-gold-400 text-charcoal-800 font-bold"
           >
-            E
+            M
           </motion.span>
           <span className="font-semibold tracking-tight text-charcoal-800">
-            Ermedika<span className="text-rose-500">.</span>
+            Mishaclinic<span className="text-rose-500">.</span>
           </span>
         </a>
 

@@ -412,7 +412,7 @@ export const skinProblems: SkinProblem[] = [
 export const doctors: Doctor[] = [
   {
     id: "dr-sarah",
-    name: "dr. Sanfri Kefrina Syarif",
+    name: "dr. ....",
     title: "-",
     specialization: "Dermatologi & Venereologi",
     image: "/doctors/dr-sarah.jpg",
@@ -423,33 +423,33 @@ export const doctors: Doctor[] = [
       { day: "Friday", dayId: "Jumat", slots: ["10:00", "11:00", "14:00", "15:00", "16:00"] },
     ],
   },
-  {
-    id: "dr-budi",
-    name: "dr. Frien Refla Syarif",
-    title: "Sp.DVE, FINSDV",
-    specialization: "Dermatologi Estetik",
-    image: "/doctors/dr-budi.jpg",
-    bio: "Ahli di bidang dermatologi estetik dengan keahlian khusus botox, filler, dan prosedur bedah minor.",
-    schedule: [
-      { day: "Tuesday", dayId: "Selasa", slots: ["08:00", "09:00", "10:00", "13:00", "14:00"] },
-      { day: "Thursday", dayId: "Kamis", slots: ["09:00", "10:00", "11:00", "15:00", "16:00"] },
-      { day: "Saturday", dayId: "Sabtu", slots: ["09:00", "10:00", "11:00"] },
-    ],
-  },
-  {
-    id: "dr-andini",
-    name: "dr. Herliana Widyantari",
-    title: "-",
-    specialization: "Dokter Umum & Estetika",
-    image: "/doctors/dr-andini.jpg",
-    bio: "Dokter umum dengan sertifikasi estetika medis. Melayani konsultasi kulit dasar, perawatan wajah, dan program whitening.",
-    schedule: [
-      { day: "Monday", dayId: "Senin", slots: ["13:00", "14:00", "15:00", "16:00"] },
-      { day: "Tuesday", dayId: "Selasa", slots: ["11:00", "13:00", "14:00", "15:00"] },
-      { day: "Thursday", dayId: "Kamis", slots: ["08:00", "09:00", "10:00", "11:00"] },
-      { day: "Saturday", dayId: "Sabtu", slots: ["10:00", "11:00", "12:00"] },
-    ],
-  },
+  // {
+  //   id: "dr-budi",
+  //   name: "dr. Frien Refla Syarif",
+  //   title: "Sp.DVE, FINSDV",
+  //   specialization: "Dermatologi Estetik",
+  //   image: "/doctors/dr-budi.jpg",
+  //   bio: "Ahli di bidang dermatologi estetik dengan keahlian khusus botox, filler, dan prosedur bedah minor.",
+  //   schedule: [
+  //     { day: "Tuesday", dayId: "Selasa", slots: ["08:00", "09:00", "10:00", "13:00", "14:00"] },
+  //     { day: "Thursday", dayId: "Kamis", slots: ["09:00", "10:00", "11:00", "15:00", "16:00"] },
+  //     { day: "Saturday", dayId: "Sabtu", slots: ["09:00", "10:00", "11:00"] },
+  //   ],
+  // },
+  // {
+  //   id: "dr-andini",
+  //   name: "dr. Herliana Widyantari",
+  //   title: "-",
+  //   specialization: "Dokter Umum & Estetika",
+  //   image: "/doctors/dr-andini.jpg",
+  //   bio: "Dokter umum dengan sertifikasi estetika medis. Melayani konsultasi kulit dasar, perawatan wajah, dan program whitening.",
+  //   schedule: [
+  //     { day: "Monday", dayId: "Senin", slots: ["13:00", "14:00", "15:00", "16:00"] },
+  //     { day: "Tuesday", dayId: "Selasa", slots: ["11:00", "13:00", "14:00", "15:00"] },
+  //     { day: "Thursday", dayId: "Kamis", slots: ["08:00", "09:00", "10:00", "11:00"] },
+  //     { day: "Saturday", dayId: "Sabtu", slots: ["10:00", "11:00", "12:00"] },
+  //   ],
+  // },
 ];
 
 export const articles: Article[] = [

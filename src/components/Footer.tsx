@@ -8,10 +8,10 @@ export function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center gap-2 mb-4">
               <span className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-rose-300 to-gold-400 text-charcoal-800 font-bold">
-                E
+                M
               </span>
               <span className="font-semibold text-lg text-cream-50">
-                Ermedika<span className="text-rose-400">.</span>
+                Mishaclinic<span className="text-rose-400">.</span>
               </span>
             </div>
             <p className="text-sm text-cream-200/80 leading-relaxed max-w-md">
@@ -36,7 +36,7 @@ export function Footer() {
             <ul className="space-y-3 text-sm text-cream-200/80">
               <li className="flex items-start gap-3">
                 <MapPin size={16} className="mt-0.5 text-rose-300 shrink-0" />
-                <span>Ruko Melati Mas Square, Blok A1, Jl. Bougenville Raya No.7, RT.1/RW.1, Lengkong Karya, Kec. Serpong Utara, Kota Tangerang Selatan, Banten 15310 </span>
+                <span>Jl. KH. Hasyim Ashari, RT.008/RW.002, Pinang, Kec. Pinang, Kota Tangerang, Banten 15145 </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={16} className="text-rose-300 shrink-0" />
@@ -44,7 +44,7 @@ export function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={16} className="text-rose-300 shrink-0" />
-                <span>halo@ermedikaclinic.co.id</span>
+                <span>halo@Mishaclinicclinic.co.id</span>
               </li>
             </ul>
           </div>
@@ -67,7 +67,7 @@ export function Footer() {
         </div>
 
         <div className="mt-14 pt-8 border-t border-cream-100/10 flex flex-col md:flex-row items-center justify-between gap-3 text-xs text-cream-200/60">
-          <div>© {new Date().getFullYear()} Ermedika Clinic. All rights reserved.</div>
+          <div>© {new Date().getFullYear()} Mishaclinic Clinic. All rights reserved.</div>
           <div className="flex gap-6">
             <a href="#" className="hover:text-rose-300">Privacy</a>
             <a href="#" className="hover:text-rose-300">Terms</a>
