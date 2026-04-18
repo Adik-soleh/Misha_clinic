@@ -20,7 +20,7 @@ export async function generateMetadata({
   const article = articles.find((a) => a.slug === slug);
   if (!article) return {};
   return {
-    title: `${article.title} — Ermedika Clinic`,
+    title: `${article.title} — Misha Clinic`,
     description: article.excerpt,
   };
 }

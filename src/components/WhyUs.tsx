@@ -10,7 +10,7 @@ export function WhyUs() {
         <div className="grid md:grid-cols-2 gap-12 md:gap-16 items-start">
           <div className="md:sticky md:top-32">
             <div className="text-xs uppercase tracking-[0.2em] text-rose-500 font-medium mb-3">
-              Mengapa Ermedika
+              Mengapa Misha
             </div>
             <h2 className="text-3xl md:text-5xl font-semibold tracking-tight text-charcoal-800">
               Komitmen pada<br />

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
+import { Loader } from "@/components/Loader";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -10,7 +11,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Ermedika Clinic — Klinik Kecantikan & Kesehatan Kulit",
+  title: "Misha Clinic — Klinik Kecantikan & Kesehatan Kulit",
   description:
     "Klinik dermatologi dan estetika terpercaya. Konsultasi dokter spesialis kulit, laser treatment, acne therapy, anti-aging, dan lebih banyak lagi.",
   keywords: [
@@ -20,10 +21,10 @@ export const metadata: Metadata = {
     "laser",
     "anti aging",
     "klinik kecantikan",
-    "ermedika",
+    "misha",
   ],
   openGraph: {
-    title: "Ermedika Clinic",
+    title: "Misha Clinic",
     description: "Klinik kecantikan & kesehatan kulit terpercaya",
     type: "website",
   },
@@ -36,7 +37,10 @@ export default function RootLayout({
 }) {
   return (
     <html lang="id" className={outfit.variable} data-scroll-behavior="smooth">
-      <body className="font-sans antialiased">{children}</body>
+      <body className="font-sans antialiased">
+        <Loader />
+        {children}
+      </body>
     </html>
   );
 }

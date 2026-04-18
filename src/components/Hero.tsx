@@ -6,19 +6,19 @@ import { AutoCarousel, type CarouselItem } from "./AutoCarousel";
 
 const HERO_SHOWCASE: CarouselItem[] = [
   {
-    src: "https://picsum.photos/seed/ermedika-hero-1/1600/900",
+    src: "https://picsum.photos/seed/misha-hero-1/1600/900",
     caption: "Klinik Spesialis Kulit & Estetika di Tangerang",
   },
   {
-    src: "https://picsum.photos/seed/ermedika-hero-2/1600/900",
+    src: "https://picsum.photos/seed/misha-hero-2/1600/900",
     caption: "Teknologi laser & estetika terkini",
   },
   {
-    src: "https://picsum.photos/seed/ermedika-hero-3/1600/900",
+    src: "https://picsum.photos/seed/misha-hero-3/1600/900",
     caption: "Ditangani langsung dokter Sp.DVE",
   },
   {
-    src: "https://picsum.photos/seed/ermedika-hero-4/1600/900",
+    src: "https://picsum.photos/seed/misha-hero-4/1600/900",
     caption: "Ruang treatment privat & nyaman",
   },
 ];

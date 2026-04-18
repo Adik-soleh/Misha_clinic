@@ -6,9 +6,9 @@ import { TreatmentsExplorer } from "@/components/TreatmentsExplorer";
 import { skinProblems } from "@/lib/data";
 
 export const metadata: Metadata = {
-  title: "Treatment — Ermedika Clinic",
+  title: "Treatment — Misha Clinic",
   description:
-    "Semua treatment dermatologi & estetika di Ermedika Clinic. Filter berdasarkan kategori untuk menemukan treatment yang tepat.",
+    "Semua treatment dermatologi & estetika di Misha Clinic. Filter berdasarkan kategori untuk menemukan treatment yang tepat.",
 };
 
 export default function TreatmentsPage() {

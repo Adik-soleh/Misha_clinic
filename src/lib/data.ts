@@ -58,7 +58,7 @@ export const skinProblems: SkinProblem[] = [
     icon: "✦",
     description: "Peradangan kulit akibat pori-pori tersumbat — dari ringan hingga cystic acne.",
     longDescription:
-      "Ermedika menangani semua tipe jerawat: komedonal, papulopustular, nodular, hingga kistik. Pendekatan kami berbasis evidence — kombinasi medikamentosa dan prosedur untuk mengontrol peradangan serta mencegah bekas.",
+      "Misha menangani semua tipe jerawat: komedonal, papulopustular, nodular, hingga kistik. Pendekatan kami berbasis evidence — kombinasi medikamentosa dan prosedur untuk mengontrol peradangan serta mencegah bekas.",
     beforeAfter: [
       ba("ac-1", "8 sesi Acne Facial Therapy", "acne1"),
       ba("ac-2", "4 sesi Laser Acne", "acne2"),
@@ -467,7 +467,7 @@ Jerawat kistik terbentuk ketika pori-pori tersumbat oleh minyak, sel kulit mati,
 Penanganan lini pertama biasanya meliputi kombinasi topikal (retinoid, benzoyl peroxide) dan antibiotik oral pada fase akut. Untuk kasus persisten, dokter dermatologi dapat meresepkan isotretinoin oral — standar emas terapi jerawat kistik berat.
 
 ## Peran Prosedur Pendukung
-Di Ermedika, kami sering mengombinasikan terapi medikamentosa dengan Laser Acne Treatment untuk mempercepat eradikasi bakteri, serta intralesi kortikosteroid untuk mengecilkan lesi aktif dengan cepat dan mengurangi risiko bekas.
+Di Misha, kami sering mengombinasikan terapi medikamentosa dengan Laser Acne Treatment untuk mempercepat eradikasi bakteri, serta intralesi kortikosteroid untuk mengecilkan lesi aktif dengan cepat dan mengurangi risiko bekas.
 
 ## Pencegahan Bekas
 Intervensi sejak dini adalah kunci. Jangan memencet jerawat kistik — ini memperdalam peradangan. Gunakan sunscreen setiap hari untuk mencegah hiperpigmentasi, dan konsultasikan bekas yang sudah terbentuk pada dokter agar terapi resurfacing seperti microneedling RF atau subcision dapat dipertimbangkan tepat waktu.

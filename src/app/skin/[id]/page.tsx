@@ -21,7 +21,7 @@ export async function generateMetadata({
   const problem = skinProblems.find((p) => p.id === id);
   if (!problem) return {};
   return {
-    title: `${problem.titleId} (${problem.title}) — Ermedika Clinic`,
+    title: `${problem.titleId} (${problem.title}) — Misha Clinic`,
     description: problem.description,
   };
 }

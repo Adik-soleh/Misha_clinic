@@ -21,7 +21,7 @@ export function buildWhatsAppMessage(data: {
   complaint?: string;
 }): string {
   const lines = [
-    "Halo Ermedika Clinic! 👋",
+    "Halo Misha Clinic! 👋",
     "Saya ingin membuat janji konsultasi.",
     "",
   ];

@@ -6,7 +6,7 @@ import { Footer } from "@/components/Footer";
 import { WhatsAppWidget } from "@/components/WhatsAppWidget";
 
 export const metadata: Metadata = {
-  title: "Tentang Kami — Ermedika Clinic",
+  title: "Tentang Kami — Misha Clinic",
   description:
     "Klinik Spesialis Kulit dan Estetika di Tangerang. Ditangani Dokter Spesialis Dermatologi, Venereologi, dan Estetika (Sp.DVE).",
 };
@@ -35,7 +35,7 @@ export default function AboutPage() {
             .
           </h1>
           <p className="mt-6 text-lg text-charcoal-700 leading-relaxed">
-            Ermedika Clinic adalah Klinik Spesialis Kulit dan Kelamin di
+            Misha Clinic adalah Klinik Spesialis Kulit dan Kelamin di
             Tangerang, Banten yang fokus pada layanan Dermatologi Estetik dan
             Bedah Kulit <em>(Skin Surgery)</em>. Klinik ini ditangani langsung
             oleh Dokter Spesialis Dermatologi, Venereologi, dan Estetika
@@ -64,7 +64,7 @@ export default function AboutPage() {
             </div>
             <div>
               <p className="text-charcoal-700 leading-relaxed mb-6">
-                Sebagai klinik estetika terpercaya di Tangerang, Ermedika Clinic
+                Sebagai klinik estetika terpercaya di Tangerang, Misha Clinic
                 melayani berbagai permasalahan kulit:
               </p>
               <ul className="space-y-3">
@@ -101,7 +101,7 @@ export default function AboutPage() {
             title="Bedah Kulit oleh Dokter Spesialis"
             body={
               <>
-                Ermedika Clinic menyediakan layanan bedah kulit di Tangerang
+                Misha Clinic menyediakan layanan bedah kulit di Tangerang
                 untuk indikasi medis maupun estetik. Prosedur dilakukan dokter
                 spesialis dengan standar sterilisasi dan protokol medis ketat —
                 meliputi pengangkatan lesi kulit, minor surgery, dan prosedur
